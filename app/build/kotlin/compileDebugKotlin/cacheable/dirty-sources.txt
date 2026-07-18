@@ -1,0 +1,11 @@
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\MainActivity.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\ui\viewmodel\LibroViewModel.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\ui\navigation\NavGraph.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\data\repository\LibroRepository.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\ui\theme\Type.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\data\model\Libro.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\ui\screens\FormularioLibroScreen.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\data\remote\RetrofitInstance.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\data\remote\ApiService.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\ui\theme\Theme.kt
+C:\Users\hguzm\OneDrive\Desktop\practica_no2\android-biblioteca\app\src\main\java\com\example\biblioteca\ui\screens\ListaLibrosScreen.kt
